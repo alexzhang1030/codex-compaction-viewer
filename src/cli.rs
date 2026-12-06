@@ -454,3 +454,7 @@ fn compact_number(value: i64) -> String {
         value.to_string()
     }
 }
+
+#[cfg(test)]
+#[path = "../tests/support/cli.rs"]
+mod tests;
