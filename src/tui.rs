@@ -1875,3 +1875,7 @@ fn format_json_if_possible(value: &str) -> String {
         .and_then(|value| serde_json::to_string_pretty(&value).ok())
         .unwrap_or_else(|| value.to_string())
 }
+
+#[cfg(test)]
+#[path = "../tests/support/tui.rs"]
+mod tests;
